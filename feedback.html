@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback &amp; Feature Requests — Indie Builder Apps</title>
+<meta name="description" content="Send a feature request or bug report for Shekinah, Ave Maria, Sati Path, Shell & Tell, Recipova, OwnLedger and our other apps. No account, no tracking — your message opens in your own email app.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.6}
+.wrap{max-width:640px;margin:0 auto;padding:40px 20px 64px}h1{font-family:Georgia,serif;font-size:34px;margin:0 0 8px}
+.sub{color:#6B6B6B;margin:0 0 32px}label{display:block;font-weight:600;margin:20px 0 6px}
+select,input,textarea{width:100%;padding:12px;border:1px solid #DDD5C2;border-radius:12px;font:inherit;background:#fff}
+textarea{min-height:140px}button{margin-top:28px;width:100%;padding:14px;border:0;border-radius:999px;background:#B9975B;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.note{color:#6B6B6B;font-size:14px;margin-top:16px}a{color:#111}
+</style></head><body><div class="wrap">
+<h1>Feedback</h1>
+<p class="sub">Tell us what you need. This form has no tracking and stores nothing — it opens a pre-filled message in your own email app, and you press send.</p>
+<form id="f">
+<label for="app">App</label>
+<select id="app" required>
+<option>Shekinah</option><option>Ave Maria</option><option>Sati Path</option>
+<option>Shell &amp; Tell</option><option>Recipova</option><option>OwnLedger</option>
+<option>Pactday</option><option>Twinova</option><option>Still Lit</option>
+<option>Cat Grave</option><option>Other</option>
+</select>
+<label for="type">Type</label>
+<select id="type"><option>Feature request</option><option>Bug report</option><option>Other</option></select>
+<label for="version">App version &amp; device (optional)</label>
+<input id="version" placeholder="e.g. 1.0.3, iPhone 15, iOS 26">
+<label for="desc">Your message</label>
+<textarea id="desc" required placeholder="What would you like the app to do? For a bug: what happened, and what did you expect?"></textarea>
+<label for="contact">Contact (optional, if different from your email)</label>
+<input id="contact" placeholder="Optional">
+<button type="submit">Open in my email app</button>
+<p class="note">Prefer plain email? Write to <a href="mailto:veron.wangwei@outlook.com">veron.wangwei@outlook.com</a>. We read everything and reply as quickly as we can.</p>
+</form></div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+var app=document.getElementById('app').value,type=document.getElementById('type').value,
+v=document.getElementById('version').value,d=document.getElementById('desc').value,
+c=document.getElementById('contact').value;
+var subject='['+app+'] '+type;
+var body='App: '+app+'\nType: '+type+'\nVersion/device: '+(v||'-')+'\nContact: '+(c||'-')+'\n\n'+d;
+location.href='mailto:veron.wangwei@outlook.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
+</script></body></html>
