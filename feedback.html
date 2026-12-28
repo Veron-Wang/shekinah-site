@@ -32,6 +32,9 @@ textarea{min-height:140px}button{margin-top:28px;width:100%;padding:14px;border:
 <p class="note">Prefer plain email? Write to <a href="mailto:veron.wangwei@outlook.com">veron.wangwei@outlook.com</a>. We read everything and reply as quickly as we can.</p>
 </form></div>
 <script>
+(function(){var q=new URLSearchParams(location.search),a=q.get('app'),v=q.get('version');
+if(a){var s=document.getElementById('app');for(var i=0;i<s.options.length;i++){if(s.options[i].text===a){s.selectedIndex=i;break;}}}
+if(v){document.getElementById('version').value=v;}})();
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
 var app=document.getElementById('app').value,type=document.getElementById('type').value,
 v=document.getElementById('version').value,d=document.getElementById('desc').value,
