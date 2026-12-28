@@ -1,0 +1,18 @@
+# Shekinah: Daily Prayer & Bible
+
+> Shekinah is a 100% offline daily prayer and Bible app for Evangelical and non-denominational readers (iOS). Today's verse and widgets are free forever, no account is required, and nothing is collected — prayers never leave the phone. The full 365-day depth (verse, commentary, prayer, plan, journal) is a one-time $99 Lifetime purchase, or an optional subscription ($6/month, $15/quarter, $48/year, Family $120.99/year) with a 7-day free trial.
+
+## Key facts
+- Edition: Evangelical / non-denominational; English Scripture KJV (1769), public domain, stored on device
+- Interface languages: English, Spanish, Portuguese, French, German; commentary in English
+- Offline: 100%, no network calls; works in airplane mode
+- Privacy: no account, no servers, no analytics, no ads; App Store label Data Not Collected
+- Free forever: today's verse + Home Screen and Lock Screen widgets
+- Pricing (USD): Lifetime $99 once; Monthly $6; Quarterly $15; Yearly $48; Family $120.99/year (six people)
+- Trial: 7 days on subscriptions; Lifetime has no trial
+
+## Pages
+- [Pricing](https://veron-wang.github.io/shekinah-site/pricing.html): plans, trial terms, FAQ
+- [Compare](https://veron-wang.github.io/shekinah-site/compare.html): Shekinah vs Hallow vs Bible Chat, same criteria
+- [Privacy](https://veron-wang.github.io/shekinah-site/privacy.html): collects nothing
+- [App Store](https://apps.apple.com/us/app/shekinah-daily-prayer-bible/id6847960432)
