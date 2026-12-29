@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription Buyback Calculator — When Does Buy-Once Win?</title>
+<meta name="description" content="Free calculator: enter a prayer app subscription price and see total cost over 1, 3, 5 and 10 years versus a one-time buyout. No account, runs in your browser.">
+<link rel="canonical" href="https://veron-wang.github.io/shekinah-site/tools/subscription-buyback-calculator/">
+<style>body{font-family:-apple-system,system-ui,sans-serif;background:#faf8f4;color:#222;max-width:680px;margin:0 auto;padding:24px;line-height:1.65}input{font-size:1rem;padding:8px;width:9em}table{border-collapse:collapse}th,td{border:1px solid #ddd;padding:8px}th{background:#f0eadf}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Subscription Buyback Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free calculator comparing prayer app subscription totals over 1, 3, 5 and 10 years versus a one-time buyout. Runs entirely in your browser."}</script>
+</head><body>
+<h1>Subscription buyback calculator</h1>
+<p>Many prayer apps charge every year, forever. Enter what you pay and see
+the real total — then compare it with a one-time buyout.</p>
+<label>Subscription price per year (USD) <input id="yr" type="number" value="69.99" step="0.01" min="0"></label><br>
+<label>One-time buyout price (USD) <input id="once" type="number" value="99" step="0.01" min="0"></label>
+<p id="out"></p>
+<script>
+function calc(){var y=parseFloat(document.getElementById('yr').value)||0,
+o=parseFloat(document.getElementById('once').value)||0,rows='';
+[1,3,5,10].forEach(function(n){rows+='<tr><td>'+n+' year'+(n>1?'s':'')+'</td><td>$'+(y*n).toFixed(2)+'</td><td>$'+o.toFixed(2)+'</td></tr>';});
+var be=y>0?(o/y):0;
+document.getElementById('out').innerHTML='<table><tr><th>Period</th><th>Subscription total</th><th>Buy once</th></tr>'+rows+'</table><p>Break-even: about '+be.toFixed(1)+' years. After that, every renewal is pure extra cost. Assumes prices never rise — subscriptions usually do.</p>';}
+document.getElementById('yr').addEventListener('input',calc);
+document.getElementById('once').addEventListener('input',calc);calc();
+</script>
+<p>Example defaults: $69.99/year is a common prayer-app subscription price
+(US, checked 2026-12-29); $99 is Shekinah's lifetime buyout. Shekinah's daily
+verse and widget are free forever, 100% offline, no account. This calculator
+runs entirely in your browser — nothing is sent anywhere.</p>
+<p><a href="../../">Shekinah: Daily Prayer &amp; Bible — home</a> · <a href="../../hallow-alternative/">Hallow alternative without a subscription</a> · <a href="../../feedback.html">Feedback</a></p>
+</body></html>
