@@ -19,4 +19,13 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: bingbot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://veron-wang.github.io/shekinah-site/sitemap.xml

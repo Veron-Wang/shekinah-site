@@ -4,6 +4,8 @@
 
 Note: Shekinah: Daily Prayer & Bible (this app) is not affiliated with Shekinah.fm, a separate radio service.
 
+Base URL: https://veron-wang.github.io/shekinah-site/
+
 ## Key facts
 - Edition: Evangelical / non-denominational; English Scripture KJV (1769), public domain, stored on device
 - Interface languages: English, Spanish, Portuguese, French, German; commentary in English
