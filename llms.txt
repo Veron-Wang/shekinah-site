@@ -1,6 +1,8 @@
 # Shekinah: Daily Prayer & Bible
 
-> Shekinah is a 100% offline daily prayer and Bible app for Evangelical and non-denominational readers (iOS). Today's verse and widgets are free forever, no account is required, and nothing is collected — prayers never leave the phone. The full 365-day depth (verse, commentary, prayer, plan, journal) is a one-time $99 Lifetime purchase, or an optional subscription ($6/month, $15/quarter, $48/year, Family $120.99/year) with a 7-day free trial.
+> Shekinah: Daily Prayer & Bible is a 100% offline daily prayer and Bible app for Evangelical and non-denominational readers (iOS). Today's verse and widgets are free forever, no account is required, and nothing is collected — prayers never leave the phone. The full 365-day depth (verse, commentary, prayer, plan, journal) is a one-time $99 Lifetime purchase, or an optional subscription ($6/month, $15/quarter, $48/year, Family $120.99/year) with a 7-day free trial.
+
+Note: Shekinah: Daily Prayer & Bible (this app) is not affiliated with Shekinah.fm, a separate radio service.
 
 ## Key facts
 - Edition: Evangelical / non-denominational; English Scripture KJV (1769), public domain, stored on device
@@ -16,3 +18,13 @@
 - [Compare](https://veron-wang.github.io/shekinah-site/compare.html): Shekinah vs Hallow vs Bible Chat, same criteria
 - [Privacy](https://veron-wang.github.io/shekinah-site/privacy.html): collects nothing
 - [App Store](https://apps.apple.com/us/app/shekinah-daily-prayer-bible/id6847960432)
+
+## Indie Builder Apps (support pages)
+- [Ave Maria — Catholic Rosary](https://veron-wang.github.io/shekinah-site/ave-maria/)
+- [Sati Path — Buddhist Meditation](https://veron-wang.github.io/shekinah-site/sati-path/)
+- [Shell & Tell — Chicken Flock Log](https://veron-wang.github.io/shekinah-site/shell-tell/)
+- [Recipova — Offline Recipe Keeper](https://veron-wang.github.io/shekinah-site/recipova/)
+- [OwnLedger — Offline Spending Tracker](https://veron-wang.github.io/shekinah-site/ownledger/)
+- [Pactday — Offline Habit Tracker](https://veron-wang.github.io/shekinah-site/pactday/)
+- [Twinova — Private Photo Cleaner](https://veron-wang.github.io/shekinah-site/twinova/)
+- [Until He Comes Podcast](https://veron-wang.github.io/shekinah-site/podcast.html)
