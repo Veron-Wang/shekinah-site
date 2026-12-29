@@ -27,4 +27,3 @@ Note: Shekinah: Daily Prayer & Bible (this app) is not affiliated with Shekinah.
 - [OwnLedger — Offline Spending Tracker](https://veron-wang.github.io/shekinah-site/ownledger/)
 - [Pactday — Offline Habit Tracker](https://veron-wang.github.io/shekinah-site/pactday/)
 - [Twinova — Private Photo Cleaner](https://veron-wang.github.io/shekinah-site/twinova/)
-- [Until He Comes Podcast](https://veron-wang.github.io/shekinah-site/podcast.html)
