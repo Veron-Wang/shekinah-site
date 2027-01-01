@@ -24,10 +24,11 @@ Base URL: https://veron-wang.github.io/shekinah-site/
 - [App Store](https://apps.apple.com/us/app/shekinah-daily-prayer-bible/id6847960432)
 
 ## Indie Builder Apps (support pages)
+All are iOS apps by Solforge Labs: offline-first, no account, Data Not Collected, buy-once pricing (U.S. store prices below).
+- [Shell & Tell — Chicken Flock Log](https://veron-wang.github.io/shekinah-site/shell-tell/): 100% offline backyard chicken flock and egg log. Free up to 8 hens with all reports and CSV/JSON export free forever; Plus $24.99 once. App Store: https://apps.apple.com/us/app/shell-tell/id6849179794
+- [Twinova — Private Photo Cleaner](https://veron-wang.github.io/shekinah-site/twinova/): on-device near-duplicate and burst photo finder, no weekly subscription. Free 10 similar-photo groups/month plus unlimited screenshot/large-video cleanup; 7-day pass $2.99, Lifetime $14.99 once. App Store: https://apps.apple.com/us/app/twinova-photo-cleaner/id6853373542
+- [Recipova — Offline Recipe Keeper](https://veron-wang.github.io/shekinah-site/recipova/): offline recipe keeper, no account. Free for 30 recipes; unlimited $14.99 once; Markdown export always free. App Store: https://apps.apple.com/us/app/id6853281790
+- [Pactday — Offline Habit Tracker](https://veron-wang.github.io/shekinah-site/pactday/): 100% offline habit tracker, streaks respect rest days, export free forever. Free for 3 habits; unlimited $6.99 once. App Store: https://apps.apple.com/us/app/id6853373224
 - [Ave Maria — Catholic Rosary](https://veron-wang.github.io/shekinah-site/ave-maria/)
 - [Sati Path — Buddhist Meditation](https://veron-wang.github.io/shekinah-site/sati-path/)
-- [Shell & Tell — Chicken Flock Log](https://veron-wang.github.io/shekinah-site/shell-tell/)
-- [Recipova — Offline Recipe Keeper](https://veron-wang.github.io/shekinah-site/recipova/)
 - [OwnLedger — Offline Spending Tracker](https://veron-wang.github.io/shekinah-site/ownledger/)
-- [Pactday — Offline Habit Tracker](https://veron-wang.github.io/shekinah-site/pactday/)
-- [Twinova — Private Photo Cleaner](https://veron-wang.github.io/shekinah-site/twinova/)
